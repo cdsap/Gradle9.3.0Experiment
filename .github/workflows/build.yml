@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - 9.3.0
+      - 6
   pull_request:
 
 concurrency:
